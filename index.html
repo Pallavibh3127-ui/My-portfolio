@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pallavi BH | Portfolio</title>
+  <meta name="description" content="Portfolio of Pallavi BH, Aspiring Data Analyst.">
+  <link rel="stylesheet" href="/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand"><a href="#home">Pallavi BH.</a></div>
+      <div class="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#profiles">Profiles</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li>
+          <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+            <i class="fas fa-sun"></i> <!-- Default to sun since default is dark -->
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <header id="home" class="section hero" style="position:relative; overflow:hidden;">
+    <!-- Abstract DS/WD Flowchart Graphic -->
+    <div
+      style="position: absolute; right: 5%; top: 50%; transform: translateY(-50%); opacity: 0.05; pointer-events: none; z-index: 0;">
+      <svg width="400" height="400" viewBox="0 0 100 100" fill="none" stroke="var(--text-color)" stroke-width="1.5"
+        stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="10" cy="50" r="4" />
+        <path d="M14 50 L36 30" />
+        <circle cx="40" cy="30" r="4" />
+        <path d="M14 50 L36 70" />
+        <circle cx="40" cy="70" r="4" />
+        <path d="M44 30 L66 10" />
+        <circle cx="70" cy="10" r="4" />
+        <path d="M44 30 L66 50" />
+        <circle cx="70" cy="50" r="4" />
+        <path d="M44 70 L66 50" />
+        <path d="M44 70 L66 90" />
+        <circle cx="70" cy="90" r="4" />
+        <path d="M74 50 L96 30" />
+        <circle cx="100" cy="30" r="4" />
+      </svg>
+    </div>
+    <div class="container hero-content animate-on-scroll" style="position:relative; z-index:1;">
+      <h1>Hello, I am Pallavi BH <br><span class="typing-text"></span><span class="cursor">|</span></h1>
+      <p>Turning data into actionable insights and strategic decisions.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#resume" class="btn btn-secondary">Download CV</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section bg-alt">
+    <div class="container animate-on-scroll">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-wrapper" style="position:relative; z-index:1;">
+        <!-- Abstract Neural Network SVG -->
+        <div
+          style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); opacity: 0.05; z-index: -1; pointer-events: none; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center;">
+          <svg width="100%" height="300" viewBox="0 0 200 200" stroke="var(--text-color)" stroke-width="0.5"
+            fill="none">
+            <path d="M20 20 L80 60 L140 30 L180 80 L160 140 L100 120 L40 160 Z" stroke-dasharray="2 2" />
+            <circle cx="20" cy="20" r="2" fill="var(--accent-color)" />
+            <circle cx="80" cy="60" r="2" fill="var(--accent-color)" />
+            <circle cx="140" cy="30" r="2" fill="var(--accent-color)" />
+            <circle cx="180" cy="80" r="2" fill="var(--accent-color)" />
+            <circle cx="160" cy="140" r="2" fill="var(--accent-color)" />
+            <circle cx="100" cy="120" r="2" fill="var(--accent-color)" />
+            <circle cx="40" cy="160" r="2" fill="var(--accent-color)" />
+            <path d="M80 60 L100 120 M140 30 L180 80 M40 160 L80 60 M20 20 L100 120 M160 140 L80 60" />
+            <!-- Inner connecting nodes -->
+            <circle cx="110" cy="80" r="1.5" fill="var(--text-color)" />
+            <path d="M80 60 L110 80 L140 30 M110 80 L100 120" stroke-width="0.3" />
+          </svg>
+        </div>
+        <div class="about-image-container">
+          <!-- We expect the user to name their photo profile.jpg or similar -->
+          <img src="profile.jpg" alt="Pallavi BH" class="about-photo"
+            onerror="this.src='https://via.placeholder.com/300x300/1e293b/10b981?text=Pallavi+BH'">
+        </div>
+        <div class="about-content">
+          <p>I am a final-year <strong>BSc Data Science student</strong> at Maharani Cluster University with a strong
+            analytical mindset and a knack for solving complex problems. Having achieved <strong>91.7% in my Class
+              XII</strong> examinations, I am dedicated to academic excellence. As an <strong>Aspiring Data
+              Analyst</strong>, my goal is to discover patterns in datasets and translate them into meaningful business
+            stories to drive strategic decisions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section">
+    <div class="container animate-on-scroll">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Bachelor of Science, Data Science</h3>
+            <span class="timeline-date">2023 - 2026</span>
+            <p>Maharani Cluster University</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Class XII (Senior Secondary), State - Overall Percentage: 91.7</h3>
+            <span class="timeline-date">June 2020 - March 2022</span>
+            <p>Prajwal Composite PU College</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section bg-alt">
+    <div class="container animate-on-scroll">
+      <h2 class="section-title">Certifications</h2>
+      <div class="cards-grid">
+        <a href="https://fsp-assessment-certificates.s3.ap-southeast-1.amazonaws.com/%27/s3/buckets/fsp-assessment-certificates%27/Pallavi%2BBH_157810430.pdf.pdf"
+          target="_blank" class="card" style="text-decoration:none; color:inherit; display:block;">
+          <i class="fas fa-certificate card-icon"></i>
+          <h3>Data Science and Machine Learning</h3>
+          <p>FSP Assessment</p>
+          <span style="display:inline-block; margin-top:1rem; color:var(--accent-color); font-weight:600;"><i
+              class="fas fa-external-link-alt"></i> View Certificate</span>
+        </a>
+        <a href="https://simpli-web.app.link/e/9Nl7nzIQ01b" target="_blank" class="card"
+          style="text-decoration:none; color:inherit; display:block;">
+          <i class="fas fa-certificate card-icon"></i>
+          <h3>Power BI</h3>
+          <p>Simplilearn</p>
+          <span style="display:inline-block; margin-top:1rem; color:var(--accent-color); font-weight:600;"><i
+              class="fas fa-external-link-alt"></i> View Certificate</span>
+        </a>
+        <a href="https://simpli-web.app.link/e/0bAtEVEQ01b" target="_blank" class="card"
+          style="text-decoration:none; color:inherit; display:block;">
+          <i class="fas fa-certificate card-icon"></i>
+          <h3>Introduction to Data Analytics</h3>
+          <p>Simplilearn (Dec 2025)</p>
+          <span style="display:inline-block; margin-top:1rem; color:var(--accent-color); font-weight:600;"><i
+              class="fas fa-external-link-alt"></i> View Certificate</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container animate-on-scroll">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="cards-grid">
+        <div class="card project-card featured-project">
+          <div class="card-img-placeholder" style="background: none; height: auto;">
+            <img src="assets/todo.png" alt="Smart Todo Application"
+              style="width: 100%; height: 200px; object-fit: cover;">
+          </div>
+          <h3 style="display:flex; justify-content:space-between; align-items:flex-start;">
+            Sales and Product-Based Smart Todo Application
+            <i class="fas fa-rocket"
+              style="color:var(--accent-color); font-size:1.4rem; margin-left:1rem; flex-shrink:0;"
+              title="Web Application Project"></i>
+          </h3>
+          <p>Tech Stack: Python, Flask, SQLite, SQLAlchemy</p>
+          <div class="project-insights">
+            <ul>
+              <li>Categorized tasks into Sales and Product types</li>
+              <li>Implemented AI-based priority prediction logic</li>
+              <li>Used optimized database queries for efficient filtering.</li>
+            </ul>
+          </div>
+          <div class="project-tags">
+            <span>Python</span><span>Flask</span><span>SQLite</span><span>SQLAlchemy</span>
+          </div>
+          <div style="margin-top: 1.5rem; padding: 0 var(--spacing-lg) var(--spacing-lg);">
+            <a href="https://github.com/Pallavibh3127-ui" target="_blank" class="btn btn-secondary"><i
+                class="fab fa-github"></i> View on GitHub</a>
+          </div>
+        </div>
+        <!-- Add more projects here later if needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section bg-alt">
+    <div class="container animate-on-scroll">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-wrapper"
+        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
+
+        <div class="skill-bar">
+          <div class="skill-info" style="margin-bottom:0.5rem; color:var(--accent-color);">
+            <div class="skill-icon-name">
+              <i class="fab fa-python skill-icon"></i>
+              <span>Language</span>
+            </div>
+          </div>
+          <p style="color:var(--text-color);">Python, Java(AWT), and SQL</p>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-info" style="margin-bottom:0.5rem; color:var(--accent-color);">
+            <div class="skill-icon-name">
+              <i class="fas fa-laptop-code skill-icon"></i>
+              <span>Programming Skills</span>
+            </div>
+          </div>
+          <p style="color:var(--text-color);">Backend Development (Flask), Database Integration</p>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-info" style="margin-bottom:0.5rem; color:var(--accent-color);">
+            <div class="skill-icon-name">
+              <i class="fas fa-cogs skill-icon"></i>
+              <span>Libraries and Framework</span>
+            </div>
+          </div>
+          <p style="color:var(--text-color);">Flask, SQLAlchemy, NumPy, Pandas</p>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-info" style="margin-bottom:0.5rem; color:var(--accent-color);">
+            <div class="skill-icon-name">
+              <i class="fas fa-window-maximize skill-icon"></i>
+              <span>Web Technologies</span>
+            </div>
+          </div>
+          <p style="color:var(--text-color);">HTML, CSS</p>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-info" style="margin-bottom:0.5rem; color:var(--accent-color);">
+            <div class="skill-icon-name">
+              <i class="fas fa-screwdriver-wrench skill-icon"></i>
+              <span>Software and Tools</span>
+            </div>
+          </div>
+          <p style="color:var(--text-color);">Visual Studio Code, Cursor AI, Spyder, MS Excel, MS Word</p>
+        </div>
+
+        <div class="skill-bar">
+          <div class="skill-info" style="margin-bottom:0.5rem; color:var(--accent-color);">
+            <div class="skill-icon-name">
+              <i class="fas fa-database skill-icon"></i>
+              <span>Database</span>
+            </div>
+          </div>
+          <p style="color:var(--text-color);">SQLite</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Presence Section -->
+  <section id="profiles" class="section">
+    <div class="container animate-on-scroll">
+      <h2 class="section-title">Technical Presence</h2>
+      <div class="profiles-container">
+        <a href="https://www.hackerrank.com/profile/pallavibh3127" target="_blank" class="profile-btn">
+          <i class="fab fa-hackerrank profile-icon"></i>
+          <div>
+            <span>HackerRank</span>
+            <small class="badge-text" style="display:block; font-size:0.8rem; color:var(--text-color-muted);">Python
+              Bronze Badge</small>
+          </div>
+        </a>
+        <a href="https://github.com/Pallavibh3127-ui" target="_blank" class="profile-btn">
+          <i class="fab fa-github profile-icon"></i>
+          <span>GitHub</span>
+        </a>
+        <a href="https://leetcode.com/u/Pallavi_BH" target="_blank" class="profile-btn">
+          <i class="fas fa-code profile-icon"></i>
+          <div>
+            <span>LeetCode</span>
+            <small class="badge-text" style="display:block; font-size:0.8rem; color:var(--text-color-muted);">Active
+              Problem Solver</small>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="section bg-alt">
+    <div class="container animate-on-scroll center-text">
+      <h2 class="section-title">Resume</h2>
+      <div class="resume-preview" style="display:flex; align-items:center; flex-direction:column; gap:1.5rem;">
+        <img src="assets/resume.png" alt="Resume Preview Graphic"
+          style="width: 200px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); border: 2px solid var(--accent-color);">
+        <div>
+          <h3>Pallavi BH - Curriculum Vitae</h3>
+          <p>Data Wrangling, Statistical Analysis, Predictive Modeling, Machine Learning</p>
+        </div>
+      </div>
+      <a href="Pallavi BH.pdf" download="Pallavi BH_Resume.pdf" class="btn btn-primary btn-lg"><i
+          class="fas fa-download"></i> Download PDF</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container animate-on-scroll">
+      <h2 class="section-title">Contact Me</h2>
+      <div style="display:flex; flex-wrap:wrap; gap:2rem; justify-content:center;">
+
+        <!-- Contact Form -->
+        <div class="contact-wrapper" style="flex:1; min-width:300px; max-width:600px; margin:0;">
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" required placeholder="Your Name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" required placeholder="Your Email">
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" required placeholder="Your Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Direct Links -->
+        <div
+          style="flex:1; min-width:300px; display:flex; flex-direction:column; justify-content:center; gap:1.5rem; background:var(--card-bg); padding:2rem; border-radius:var(--border-radius); border:1px solid var(--border-color);">
+          <h3 style="font-size:1.5rem; margin-bottom:0.5rem; color:var(--text-color);">Let's Connect</h3>
+          <p style="color:var(--text-color-muted); margin-bottom:1rem;">Feel free to reach out for collaborations or
+            just a friendly chat!</p>
+
+          <a href="mailto:pallavibh3127@gmail.com" class="profile-btn" style="width:fit-content;">
+            <i class="fas fa-envelope profile-icon"></i>
+            <span>pallavibh3127@gmail.com</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/pallavi-bh" target="_blank" class="profile-btn"
+            style="width:fit-content;">
+            <i class="fab fa-linkedin profile-icon"></i>
+            <span>LinkedIn Profile</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Pallavi BH. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+
+</html>
